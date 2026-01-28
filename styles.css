@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+body {
+    background-color: #e3dac1;
+    margin: 40px;
+}
+
+
+.canvas{
+    width: 900px;
+    /*height: 500px;*/
+    background-color: #e3dac1;
+}
+
+*{
+    box-sizing: border-box;
+}
+  
+.block{
+    float: left;
+    margin: 10px;
+    border: 2px solid rgba(0, 0, 0, 0.15);
+}
+
+.black {
+    width: 220px;
+    height: 220px;
+    background-color: #111;
+
+}
+
+.bluegray {
+    width: 420px;
+    height: 220px;
+    background-color: #7f8a8f;
+    padding: 12px;
+    background: linear-gradient(to right, #7f8a8f, #4c5e63);
+}
+.inner {
+    width: 100%;
+    height: 100%;
+}
+
+.blue {
+    width: 120px;
+    height: 220px;
+    background-color: #0392d9;
+    background: linear-gradient(to right,  #0392d9, #0d74a7);
+}
+
+
+
+.long-gray {
+    width: 520px;
+    height: 220px;
+    background-color: #7f8a8f;
+    background: linear-gradient(to right, #7f8a8f, #4c5e63);
+}
+
+.clear {
+    clear: both;
+}
+
+.short-gray {
+    width: 320px;
+    height: 110px;
+    background-color: #7f8a8f;
+    background: linear-gradient(to right, #7f8a8f, #4c5e63);
+}
+
+.small-blue {
+    width: 90px;
+    height: 110px;
+    background-color: #0392d9;
+    background: linear-gradient(to right,  #0392d9, #0d74a7);
+}
+
+.small-black {
+    width: 110px;
+    height: 110px;
+    background-color: #111;
+}
+
+/*
+body {
+    background-color: red;
+  }
+  
